@@ -1,7 +1,5 @@
 # Text Document Analyzer & Word Frequency Counter
 
-![Text Document Analyzer & Word Frequency Counter](assets/logo_full.png)
-
 A desktop application built with **Python 3**, **Tkinter**, and **SQLite** using only Python's standard library (no third-party packages required). Supports both English and Amharic (Ethiopic) UTF-8 text. The `assets/` folder holds pre-generated PNG logo/icon images loaded directly with standard `tk.PhotoImage`, so no extra packages (like Pillow) are needed.
 
 ## Features
