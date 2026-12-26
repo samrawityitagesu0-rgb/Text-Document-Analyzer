@@ -68,23 +68,3 @@ From inside the `text_analyzer` project folder:
   ```bash
   python tests/test_app.py
   ```
-
-## Chapter 1–4 Study Map
-
-| Course Topic | File | Where to Look |
-| --- | --- | --- |
-| Constants & `frozenset` | `constants.py` | `ASSETS_DIR`, `LOGO_ICON_PATH`, `APP_ICON_PATH`, `SUPPORTED_EXTENSIONS`, `ETHIOPIC_PUNCTUATION`, `SENTENCE_ENDINGS`, `STOP_WORDS`, `MAX_TOP_N = 100`, `VIEW_*` |
-| Imports (`import`, `from ... import`, `as`) | `models/analysis_result.py`, `services/file_service.py`, `screens/main_window.py` | `import datetime as dt`, `from constants import ...`, `import constants` |
-| Control Flow & `match / case` | `services/analyzer_service.py`, `services/report_service.py`, `screens/main_window.py` | `sort_word_counts()`, `_select_export_formats()`, `export_current_output()` |
-| Loops, `enumerate()`, & `format()` | `services/analyzer_service.py`, `services/report_service.py`, `screens/main_window.py` | `clean_and_tokenize()`, `count_sentences()`, `TxtReportWriter.write_report()`, `_display_result()` |
-| Functions, defaults, `*args` & `**kwargs` | `services/file_service.py`, `services/analyzer_service.py` | `log_activity(action, *details, **meta)`, `format_summary(*notes, **stats)`, `validate_top_n()` |
-| Recursion (filesystem & sorting) | `services/file_service.py`, `services/analyzer_service.py` | `scan_supported_files()`, `merge_sort_items()` |
-| `lambda` & safe list copying | `services/analyzer_service.py`, `models/analysis_result.py` | `sort_word_counts()`, `data = list(items)`, `AnalysisResult.__init__()` |
-| Dict counting, Tuples & `set` ops | `services/analyzer_service.py`, `models/analysis_result.py` | `count_words()`, `compare_documents()`, `summary_tuple()` |
-| File I/O & silent append-only `\t` log | `services/file_service.py`, `services/report_service.py` | `read_text_file()`, `log_activity()`, `write_report()`, `export_comparison_report()`, `export_history_report()` |
-| Exceptions (`try/except/finally`, `ZeroDivisionError`) | `services/file_service.py`, `services/analyzer_service.py`, `services/history_db.py` | `read_text_file()`, `analyze_text()`, `HistoryDatabase` methods |
-| Debugging note (`pdb.set_trace()`) | `services/analyzer_service.py` | Comment inside `merge_sort_items()` |
-| OOP: Encapsulation, getters/setters, class/static methods | `models/document.py` | `Document` (`_source_path`, `__raw_text`, `@classmethod`, `@staticmethod`), `WordStat` |
-| OOP: Inheritance, `super()`, Polymorphism | `services/report_service.py` | `ReportWriter`, `TxtReportWriter`, `CsvReportWriter`, `export_report()` |
-| Classic Tkinter GUI & scrollable `Canvas` chart | `main.py`, `screens/main_window.py` | `TextAnalyzerWindow._build_layout()`, `analyze_document()`, `draw_chart()`, `on_chart_mousewheel()` |
-| SQLite (`sqlite3`, `?` placeholders) | `services/history_db.py` | `HistoryDatabase.initialize_table()`, `save_record()`, `get_recent_records()`, `delete_record()` |
