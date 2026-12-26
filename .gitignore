@@ -1,0 +1,16 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller build outputs (exclude when zipping source code for submission)
+build/
+dist/
+*.spec
+
+# Runtime user data
+analysis_history.db
+user_feedback.csv
+reports/*.txt
+reports/*.csv
+backups/activity_log.txt
